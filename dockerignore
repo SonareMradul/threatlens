@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.jwt_secret
+.env
+*.db
+*.db-wal
+*.db-shm
+model.joblib
+metrics.json
+evaluation.*

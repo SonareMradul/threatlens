@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.6
+scikit-learn>=1.4
+numpy>=1.26
+joblib>=1.3
+PyJWT>=2.8
+requests>=2.31
+# only needed to run the API tests in verify_platform.py
+httpx>=0.27

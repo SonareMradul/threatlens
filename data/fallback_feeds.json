@@ -1,0 +1,11 @@
+{
+  "_comment": "Offline demo data used when a live feed is unreachable. Only RFC 5737 documentation IPs and reserved .invalid/.test names - NOT real threat data.",
+  "urlhaus": [
+    "http://malware-drop.invalid/payload.exe",
+    "http://update-flash-player.invalid/setup.bin",
+    "http://198.51.100.23/bins/x86",
+    "http://dl.cdn-fast-load.test/invoice.js",
+    "http://203.0.113.77:8080/stage2.ps1"
+  ],
+  "feodo": ["192.0.2.45", "192.0.2.46", "198.51.100.12", "203.0.113.9", "198.51.100.200"]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThreatLens - CTI Triage Workstation</title>
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<div id="gate" class="gate">
+  <div class="card gate-card">
+    <h1>ThreatLens</h1>
+    <p class="muted">Invite-only Cyber Threat Intelligence platform.</p>
+    <div class="tabs"><button id="tab-login" class="on">Sign in</button><button id="tab-register">Use invite</button></div>
+    <form id="form-login">
+      <input id="l-user" placeholder="Username" autocomplete="username" required>
+      <input id="l-pass" type="password" placeholder="Password" autocomplete="current-password" required>
+      <button class="btn">Sign in</button>
+    </form>
+    <form id="form-register" hidden>
+      <input id="r-invite" placeholder="Invite code (e.g. tl_...)" required>
+      <input id="r-user" placeholder="Choose a username" autocomplete="username" required>
+      <input id="r-pass" type="password" placeholder="Password (min 8 chars)" autocomplete="new-password" required>
+      <button class="btn">Create account</button>
+    </form>
+    <p id="gate-msg" class="msg"></p>
+  </div>
+</div>
+<div id="app" hidden>
+  <header><b>ThreatLens</b><span id="ml" class="pill muted"></span><span id="who" class="muted"></span>
+    <nav id="nav"></nav><button id="logout" class="btn small ghost">Sign out</button></header>
+  <main id="view"></main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
